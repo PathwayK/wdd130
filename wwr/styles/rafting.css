@@ -89,3 +89,87 @@ header img {
    section figure img {
        width: 200px;
    }
+
+
+   /* W03 - Header Grid */
+   header {
+       display: grid;
+       grid-template-columns: 120px 1fr;
+       align-items: center;
+       background-color: var(--primary-color);
+       padding: 16px;
+   }
+
+   header img {
+       width: 120px;
+       height: auto;
+   }
+
+   /* W03 - Nav Flex */
+   header nav {
+       display: flex;
+       justify-content: space-evenly;
+       align-items: center;
+   }
+
+   header nav a {
+       color: white;
+       text-decoration: none;
+       font-size: 1.2rem;
+       padding: 8px 16px;
+   }
+
+   header nav a:hover {
+       background-color: var(--accent1-color);
+       color: var(--primary-color);
+       border-radius: 4px;
+   }
+
+   /* W03 - History Grid */
+   .history {
+       display: grid;
+       grid-template-columns: 1fr 200px 1fr;
+       gap: 16px;
+       align-items: center;
+   }
+
+   .history img {
+       width: 100%;
+       height: auto;
+   }
+
+   /* W03 - Adventure Flex */
+   .adventure {
+       display: flex;
+       flex-wrap: wrap;
+       justify-content: space-between;
+       gap: 8px;
+   }
+
+   .adventure figure {
+       text-align: center;
+   }
+
+   .adventure figure img {
+       width: 150px;
+       height: auto;
+   }
+.history h2 {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.adventure h2 {
+    width: 100%;
+    text-align: center;
+}
+.adventure figure img {
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+}
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
